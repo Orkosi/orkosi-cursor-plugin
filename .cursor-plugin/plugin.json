@@ -1,0 +1,13 @@
+{
+  "name": "orkosi",
+  "version": "1.0.0",
+  "description": "Build, run and follow products on Orkosi from Cursor: the Orkosi MCP server (products, tasks, approvals, reports, credits) and the rule that tells the agent how to use it.",
+  "author": {
+    "name": "Orkosi"
+  },
+  "homepage": "https://orkosi.com/build-with/cursor",
+  "repository": "https://github.com/Orkosi/orkosi-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["orkosi", "mcp", "products", "tasks", "deploy", "hosting"],
+  "rules": "./orkosi.mdc"
+}
