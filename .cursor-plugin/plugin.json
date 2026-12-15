@@ -8,6 +8,7 @@
   "homepage": "https://orkosi.com/build-with/cursor",
   "repository": "https://github.com/Orkosi/orkosi-cursor-plugin",
   "license": "MIT",
+  "logo": "https://orkosi.com/logo-128.png",
   "keywords": ["orkosi", "mcp", "products", "tasks", "deploy", "hosting"],
   "rules": "./orkosi.mdc"
 }
