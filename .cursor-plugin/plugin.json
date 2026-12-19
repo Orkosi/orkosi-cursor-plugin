@@ -1,7 +1,7 @@
 {
   "name": "orkosi",
   "version": "1.0.0",
-  "description": "Build, run and follow products on Orkosi from Cursor: the Orkosi MCP server (products, tasks, approvals, reports, credits) and the rule that tells the agent how to use it.",
+  "description": "Work on a website's search, social posts, blog, ads and e-mail, and build, host and run web apps on Orkosi, from Cursor: the Orkosi MCP server and the rule that tells the agent how to use it.",
   "author": {
     "name": "Orkosi"
   },
